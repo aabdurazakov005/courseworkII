@@ -12,6 +12,7 @@ import java.util.HashSet;
 import static org.junit.jupiter.api.Assertions.*;
 
 class ExaminerServiceImplTest {
+
     private final JavaQuestionService questionService = new JavaQuestionService();
     private final ExaminerServiceImpl examinerService = new ExaminerServiceImpl(questionService);
 

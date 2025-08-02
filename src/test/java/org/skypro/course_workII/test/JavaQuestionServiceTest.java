@@ -3,11 +3,8 @@ package org.skypro.course_workII.test;
 import org.junit.jupiter.api.Test;
 import org.skypro.course_workII.Question;
 import org.skypro.course_workII.service.JavaQuestionService;
-
 import java.util.Collection;
-
 import static org.junit.jupiter.api.Assertions.*;
-
 
 class JavaQuestionServiceTest {
     private final JavaQuestionService questionService = new JavaQuestionService();

@@ -1,9 +1,7 @@
 package org.skypro.course_workII.controller;
-
 import org.skypro.course_workII.Question;
 import org.skypro.course_workII.service.ExaminerService;
 import org.springframework.web.bind.annotation.*;
-
 import java.util.Collection;
 
 @RestController
